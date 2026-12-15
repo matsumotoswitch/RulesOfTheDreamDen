@@ -1,4 +1,12 @@
 #!/bin/sh
 # Block commits that would publish copyrighted rule-book originals.
 # Enable once per clone:  git config core.hooksPath .githooks
-exec python3 tools/check_no_originals.py --staged
+# Note: on Windows, python3 is often only the Microsoft Store stub,
+# so prefer the py launcher / python there; python3 is the Linux name.
+for py in py python python3; do
+    if command -v "$py" >/dev/null 2>&1; then
+        exec "$py" tools/check_no_originals.py --staged
+    fi
+done
+echo "check_no_originals: no python interpreter found" >&2
+exit 1
