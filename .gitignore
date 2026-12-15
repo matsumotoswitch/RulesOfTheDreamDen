@@ -1,0 +1,33 @@
+# --- Collected original texts: NEVER commit these ---
+# The Comprehensive Rules text is copyrighted by Wizards of the Coast,
+# and the Japanese translations are the work of their translators
+# (mjmj.info). Originals live only in data-private/ on local machines.
+data-private/
+
+# Original-file name patterns, wherever they appear
+cr-19*.txt
+cr-20*.txt
+cr-19*.pdf
+cr-20*.pdf
+comprehensive-19*.txt
+comprehensive-20*.txt
+comprehensive-19*.doc
+comprehensive-20*.doc
+rulebook-*.txt
+JPN_CR_*
+CompRules_j.*
+CompRules_j_*
+MagicCompRules.*
+MagicCompRules*.txt
+rules[0-9]*j.txt
+rules[0-9]*j.html
+comprulebook-*.txt
+c_991101diff.txt
+CR_DOC*.zip
+CR_ISilo.zip
+
+# --- General ---
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,964 @@
+{
+ "files": [
+  {
+   "file": "cr-1997-03-24-5ED.txt",
+   "bytes": 82858,
+   "sha256": "7434ca02fb2a576c4627282be67455de1a0c0ecea8ea9223f4b9355c19577995",
+   "effective_date": null,
+   "source": "https://backup.academyruins.com/cr/cr-1997-03-24-5ED.txt"
+  },
+  {
+   "file": "cr-1999-04-23-6ED.txt",
+   "bytes": 143873,
+   "sha256": "715e81bde0980406ae3f6a7f32f4602491b4b9c42bdbf34886a2db98424cc528",
+   "effective_date": null,
+   "source": "https://backup.academyruins.com/cr/cr-1999-04-23-6ED.txt"
+  },
+  {
+   "file": "cr-1999-11-01-BRB.txt",
+   "bytes": 167311,
+   "sha256": "bd48907a715eafd01c2d5f379789b8070b79910b41233d1d4cd03ce774b61f2c",
+   "effective_date": "1999-11-01",
+   "source": "https://backup.academyruins.com/cr/cr-1999-11-01-BRB.txt"
+  },
+  {
+   "file": "cr-2001-07-23-APC.txt",
+   "bytes": 223727,
+   "sha256": "d99234f587e1ec8045fc608d0eb9b5456fa517c6ab10deb3b0f0471e8a6d6834",
+   "effective_date": "2001-07-23",
+   "source": "https://backup.academyruins.com/cr/cr-2001-07-23-APC.txt"
+  },
+  {
+   "file": "cr-2001-09-24-ODY.txt",
+   "bytes": 227023,
+   "sha256": "a98189181faf1a393156df1047b8605a22de431bf9921753dea35611ad7f9560",
+   "effective_date": "2001-09-24",
+   "source": "https://backup.academyruins.com/cr/cr-2001-09-24-ODY.txt"
+  },
+  {
+   "file": "cr-2002-02-20-TOR.txt",
+   "bytes": 231160,
+   "sha256": "c16d3bcdd8c947cbcf9f091d7fd81ee9e7dbdb97705b45be22e05b1d58f4ade9",
+   "effective_date": "2002-02-20",
+   "source": "https://backup.academyruins.com/cr/cr-2002-02-20-TOR.txt"
+  },
+  {
+   "file": "cr-2002-10-07-ONS.pdf",
+   "bytes": 158253,
+   "sha256": "46e87c73d735fa7d1590d7d234dd5619b1b53a539ca3f17e063d3e5a930095d2",
+   "effective_date": "2002-10-07",
+   "source": "https://backup.academyruins.com/cr/cr-2002-10-07-ONS.pdf"
+  },
+  {
+   "file": "cr-2003-03-15-LGN.txt",
+   "bytes": 239994,
+   "sha256": "b12fafd1ce898f648d522906e15d2c5c54b226c38b4b959971f31bc6dcde1e0b",
+   "effective_date": "2003-03-15",
+   "source": "https://backup.academyruins.com/cr/cr-2003-03-15-LGN.txt"
+  },
+  {
+   "file": "cr-2003-05-26-SCG.txt",
+   "bytes": 232840,
+   "sha256": "d63fda130097e6d129f29b13fca21fb1877c78ac3c71bee0f994b56fc2362e09",
+   "effective_date": "2003-05-26",
+   "source": "https://backup.academyruins.com/cr/cr-2003-05-26-SCG.txt"
+  },
+  {
+   "file": "cr-2003-07-01-8ED.txt",
+   "bytes": 291425,
+   "sha256": "2159cb5dde33a2d872e0fc0d19f39edb37398b51423ecc59aa7140d0a8477c8d",
+   "effective_date": "2003-07-01",
+   "source": "https://backup.academyruins.com/cr/cr-2003-07-01-8ED.txt"
+  },
+  {
+   "file": "cr-2003-12-01-MRD.txt",
+   "bytes": 308077,
+   "sha256": "acfdc8574a355854926afd90c4dc090bc858f6356832aea3236885e62f74cbda",
+   "effective_date": "2003-12-01",
+   "source": "https://backup.academyruins.com/cr/cr-2003-12-01-MRD.txt"
+  },
+  {
+   "file": "cr-2004-02-01-DST.txt",
+   "bytes": 309882,
+   "sha256": "868f8437f9b98aa22a65c50a4dde95bb16f44fa7fc88701ab08e5cc027ebf69c",
+   "effective_date": "2004-02-01",
+   "source": "https://backup.academyruins.com/cr/cr-2004-02-01-DST.txt"
+  },
+  {
+   "file": "cr-2004-06-01-5DN.txt",
+   "bytes": 312456,
+   "sha256": "2a8566cc49f14cb47bcc8380f82cef535ea2938dd0fe489b8f3ea599e546673d",
+   "effective_date": "2004-06-01",
+   "source": "https://backup.academyruins.com/cr/cr-2004-06-01-5DN.txt"
+  },
+  {
+   "file": "cr-2004-10-01-CHK.txt",
+   "bytes": 327990,
+   "sha256": "2632f91d29481351d8a1dfa7eb90d9b1c110a515fc1639aa27788646b59c44cf",
+   "effective_date": "2004-10-01",
+   "source": "https://backup.academyruins.com/cr/cr-2004-10-01-CHK.txt"
+  },
+  {
+   "file": "cr-2005-02-01-BOK.txt",
+   "bytes": 331646,
+   "sha256": "bb1ab2da5be398ecc0e52d212bfc4defac210b220fef94ec4e95cd7479439eab",
+   "effective_date": "2005-02-01",
+   "source": "https://backup.academyruins.com/cr/cr-2005-02-01-BOK.txt"
+  },
+  {
+   "file": "cr-2005-08-01-9ED.txt",
+   "bytes": 374909,
+   "sha256": "a94a822a61ea17994a5c0f1fd2669b428946b83424c9d8a9aa59764b346a982f",
+   "effective_date": "2005-08-01",
+   "source": "https://backup.academyruins.com/cr/cr-2005-08-01-9ED.txt"
+  },
+  {
+   "file": "cr-2005-10-01-RAV.txt",
+   "bytes": 396466,
+   "sha256": "6d59769f0d6314113c970c9c2563aac04d8a3f081e5a8d945fef9d620970fb49",
+   "effective_date": "2005-10-01",
+   "source": "https://backup.academyruins.com/cr/cr-2005-10-01-RAV.txt"
+  },
+  {
+   "file": "cr-2006-02-01-GPT.txt",
+   "bytes": 401953,
+   "sha256": "7548832618d939a5601ea44f817e2441cc3b07b6009358835f99530060092941",
+   "effective_date": "2006-02-01",
+   "source": "https://backup.academyruins.com/cr/cr-2006-02-01-GPT.txt"
+  },
+  {
+   "file": "cr-2006-05-01-DIS.txt",
+   "bytes": 402540,
+   "sha256": "849b4a8cff6158391bd8bbc0cc8d6fd0406a5658ed9ed80d829cecb64814fffb",
+   "effective_date": "2006-05-01",
+   "source": "https://backup.academyruins.com/cr/cr-2006-05-01-DIS.txt"
+  },
+  {
+   "file": "cr-2006-07-15-CSP.txt",
+   "bytes": 409309,
+   "sha256": "17182b8d8033370c17707b133c1f6cb2b1829015e575da5b5b2b2d597a9d1670",
+   "effective_date": "2006-07-15",
+   "source": "https://backup.academyruins.com/cr/cr-2006-07-15-CSP.txt"
+  },
+  {
+   "file": "cr-2006-10-01-TSP.txt",
+   "bytes": 417683,
+   "sha256": "e2691a3ff7acf2bf3ac2f58e1dde20abaccabe218758f4044d1760bdb6b1818a",
+   "effective_date": "2006-10-01",
+   "source": "https://backup.academyruins.com/cr/cr-2006-10-01-TSP.txt"
+  },
+  {
+   "file": "cr-2007-02-01-PLC.txt",
+   "bytes": 421683,
+   "sha256": "a0b22376faa32a90908f92100b117b9219fc3ac165c95568e7338bc3cfdbf55c",
+   "effective_date": "2007-02-01",
+   "source": "https://backup.academyruins.com/cr/cr-2007-02-01-PLC.txt"
+  },
+  {
+   "file": "cr-2007-05-01-FUT.txt",
+   "bytes": 450632,
+   "sha256": "b7724179b19d45e6f9a1ab1fcf3e6d6b1a3e77c85ce7c9fcac03322636fc3f81",
+   "effective_date": "2007-05-01",
+   "source": "https://backup.academyruins.com/cr/cr-2007-05-01-FUT.txt"
+  },
+  {
+   "file": "cr-2007-07-13-10E.txt",
+   "bytes": 449231,
+   "sha256": "40898f9fca23a7dd1a4fc262d5fd5d1a12417dbf6768c951cb79d48a0d46b2f4",
+   "effective_date": "2007-07-13",
+   "source": "https://backup.academyruins.com/cr/cr-2007-07-13-10E.txt"
+  },
+  {
+   "file": "cr-2007-09-07-MED.txt",
+   "bytes": 449034,
+   "sha256": "e1965726fbae82eedd98e8be3b4235ee99aea383ca6c357132206eb3ecf8d98c",
+   "effective_date": "2007-09-07",
+   "source": "https://backup.academyruins.com/cr/cr-2007-09-07-MED.txt"
+  },
+  {
+   "file": "cr-2007-10-01-LRW.txt",
+   "bytes": 465653,
+   "sha256": "ed6fc39ef94d292121950b79c973ba9f65e4e1088151cca8334c07bd80ed28d4",
+   "effective_date": "2007-10-01",
+   "source": "https://backup.academyruins.com/cr/cr-2007-10-01-LRW.txt"
+  },
+  {
+   "file": "cr-2008-02-01-MOR.txt",
+   "bytes": 473292,
+   "sha256": "3e00e9564bb2b85b12a97b8305e4966f7387b9dee7a3dd8b0d3806f89583443b",
+   "effective_date": "2008-02-01",
+   "source": "https://backup.academyruins.com/cr/cr-2008-02-01-MOR.txt"
+  },
+  {
+   "file": "cr-2008-05-01-SHM.txt",
+   "bytes": 481996,
+   "sha256": "9210ec12ba0a961bf5754fddd8eab81e02ad465a9266e46bcbe97e3b982cd3f6",
+   "effective_date": "2008-05-01",
+   "source": "https://backup.academyruins.com/cr/cr-2008-05-01-SHM.txt"
+  },
+  {
+   "file": "cr-2008-07-15-EVE.txt",
+   "bytes": 489851,
+   "sha256": "ecd18ca8043840a55c803aa4e7c5471e7d558c72a8aa2ddd72da682a2cb890b9",
+   "effective_date": "2008-07-15",
+   "source": "https://backup.academyruins.com/cr/cr-2008-07-15-EVE.txt"
+  },
+  {
+   "file": "cr-2008-10-01-ALA.txt",
+   "bytes": 496801,
+   "sha256": "d78bf7b60865c1051d8402cbc6ef8761db791a9b66c179fa96ec2fe7d5d216e5",
+   "effective_date": "2008-10-01",
+   "source": "https://backup.academyruins.com/cr/cr-2008-10-01-ALA.txt"
+  },
+  {
+   "file": "cr-2009-02-01-CON.txt",
+   "bytes": 501802,
+   "sha256": "cca8e2465a0225681e1cb27ac8ebea5d955256c6fa7c4db451631b4925a50aa4",
+   "effective_date": "2009-02-01",
+   "source": "https://backup.academyruins.com/cr/cr-2009-02-01-CON.txt"
+  },
+  {
+   "file": "cr-2009-05-01-ARB.txt",
+   "bytes": 504916,
+   "sha256": "9c1152e816b3596d665031b886a24953110a929314fe3e895397b83f091827be",
+   "effective_date": "2009-05-01",
+   "source": "https://backup.academyruins.com/cr/cr-2009-05-01-ARB.txt"
+  },
+  {
+   "file": "cr-2009-07-08-M10.txt",
+   "bytes": 479869,
+   "sha256": "8ccf12ebb098db9dc432827be88f559bec00797eb617be98194bc8c8058c5834",
+   "effective_date": "2009-07-11",
+   "source": "https://backup.academyruins.com/cr/cr-2009-07-08-M10.txt"
+  },
+  {
+   "file": "cr-2009-10-05-ZEN.txt",
+   "bytes": 515321,
+   "sha256": "b8e62417e6e0b24ccea7754ef80e3141e44234cf6363506e57940586f46956ee",
+   "effective_date": "2009-10-01",
+   "source": "https://backup.academyruins.com/cr/cr-2009-10-05-ZEN.txt"
+  },
+  {
+   "file": "cr-2010-02-01-WWK.txt",
+   "bytes": 529254,
+   "sha256": "272afb8fc628d2a9518de5dc5c365223b7b4579332cab94b22b25b7de0a46695",
+   "effective_date": "2010-02-01",
+   "source": "https://backup.academyruins.com/cr/cr-2010-02-01-WWK.txt"
+  },
+  {
+   "file": "cr-2010-04-23-ROE.txt",
+   "bytes": 538133,
+   "sha256": "bb501476383be3f56b45fd7113737cf3bde2cc181a12bb5f5dfc56e771612a94",
+   "effective_date": "2010-04-23",
+   "source": "https://backup.academyruins.com/cr/cr-2010-04-23-ROE.txt"
+  },
+  {
+   "file": "cr-2010-06-18-ARC.txt",
+   "bytes": 549515,
+   "sha256": "5f6a0f0fcfd7bd061420d5b710563b9ae318cbf709f8b21adbf47da0a81d19b1",
+   "effective_date": "2010-06-18",
+   "source": "https://backup.academyruins.com/cr/cr-2010-06-18-ARC.txt"
+  },
+  {
+   "file": "cr-2010-07-16-M11.txt",
+   "bytes": 555931,
+   "sha256": "ddb5908567a0dd37ec6d53bab65ae05e4d485fbf9547ee9c421bfd56c29b95db",
+   "effective_date": "2010-07-16",
+   "source": "https://backup.academyruins.com/cr/cr-2010-07-16-M11.txt"
+  },
+  {
+   "file": "cr-2010-10-01-SOM.pdf",
+   "bytes": 1308674,
+   "sha256": "6c5adad4f705b38b7412b50789cf8cc853490488c54bebc1b5c576959b4b57a1",
+   "effective_date": "2010-10-01",
+   "source": "https://backup.academyruins.com/cr/cr-2010-10-01-SOM.pdf"
+  },
+  {
+   "file": "cr-2011-02-04-MBS.txt",
+   "bytes": 573957,
+   "sha256": "e7e8155fc733f53eda88e3f052bf4a28980bc45f548535594b75491a7d90fc2a",
+   "effective_date": "2011-02-04",
+   "source": "https://backup.academyruins.com/cr/cr-2011-02-04-MBS.txt"
+  },
+  {
+   "file": "cr-2011-04-01-DDG.txt",
+   "bytes": 565427,
+   "sha256": "72303f64e7ed2fe0175f7ba8ed81881f41b78ab7fad3f5740a44cb2a7bbc3cca",
+   "effective_date": "2011-04-01",
+   "source": "https://backup.academyruins.com/cr/cr-2011-04-01-DDG.txt"
+  },
+  {
+   "file": "cr-2011-05-01-NPH.txt",
+   "bytes": 573292,
+   "sha256": "ff4d9d61f9b03829f346390b03bbe3771fac74c6352332da456c1b40cae1d3b1",
+   "effective_date": "2011-05-01",
+   "source": "https://backup.academyruins.com/cr/cr-2011-05-01-NPH.txt"
+  },
+  {
+   "file": "cr-2011-06-17-CMD.pdf",
+   "bytes": 709997,
+   "sha256": "d61ab5b62916d9e3cac9dbff63a53d176e747c43cbca3df5243dce1e0fb37fcd",
+   "effective_date": "2011-06-17",
+   "source": "https://backup.academyruins.com/cr/cr-2011-06-17-CMD.pdf"
+  },
+  {
+   "file": "cr-2011-06-17-PC2.txt",
+   "bytes": 575739,
+   "sha256": "d882d42b20840f132246fb6a37244f7605086afd73cc75986c903755388c3b8b",
+   "effective_date": "2011-06-17",
+   "source": "https://backup.academyruins.com/cr/cr-2011-06-17-PC2.txt"
+  },
+  {
+   "file": "cr-2011-07-15-M12.pdf",
+   "bytes": 708987,
+   "sha256": "9c326836e55d9e1ef759a622dec92f759128c5c251734da4297a5893f28da8f2",
+   "effective_date": "2011-07-15",
+   "source": "https://backup.academyruins.com/cr/cr-2011-07-15-M12.pdf"
+  },
+  {
+   "file": "cr-2011-09-30-ISD.txt",
+   "bytes": 585833,
+   "sha256": "f31a8f71a74fe6edb5de7ac38ab1e677b4a968df9c85ed759fbe9299d5d1a0fc",
+   "effective_date": "2011-09-30",
+   "source": "https://backup.academyruins.com/cr/cr-2011-09-30-ISD.txt"
+  },
+  {
+   "file": "cr-2012-02-01-DKA.txt",
+   "bytes": 588870,
+   "sha256": "ecf9fddc10a498fc55ce095b73dc4a0f44f62066a7bc931eaa174ed658d46812",
+   "effective_date": "2012-02-01",
+   "source": "https://backup.academyruins.com/cr/cr-2012-02-01-DKA.txt"
+  },
+  {
+   "file": "cr-2012-05-01-AVR.txt",
+   "bytes": 591918,
+   "sha256": "a8cdefbee8432c05f9836c1b47fb935b7aa35be48b1caf5a23a0df000e05903b",
+   "effective_date": "2012-05-01",
+   "source": "https://backup.academyruins.com/cr/cr-2012-05-01-AVR.txt"
+  },
+  {
+   "file": "cr-2012-07-01-M13.txt",
+   "bytes": 596909,
+   "sha256": "2474eb8ab0f41cec58b15ce91bccc74a8f57b0668333c44d0a613e08f0050354",
+   "effective_date": "2012-07-01",
+   "source": "https://backup.academyruins.com/cr/cr-2012-07-01-M13.txt"
+  },
+  {
+   "file": "cr-2012-10-01-RTR.txt",
+   "bytes": 600926,
+   "sha256": "b141fb20262b969dc31c372b2d36bfb40b6fb6969b2db6a48f9c7c89e458cafd",
+   "effective_date": "2012-10-01",
+   "source": "https://backup.academyruins.com/cr/cr-2012-10-01-RTR.txt"
+  },
+  {
+   "file": "cr-2013-02-01-GTC.txt",
+   "bytes": 604511,
+   "sha256": "18fb2796c38b398384170f595b35c28753626714d1697ea558d8324a479c3295",
+   "effective_date": "2013-02-01",
+   "source": "https://backup.academyruins.com/cr/cr-2013-02-01-GTC.txt"
+  },
+  {
+   "file": "cr-2013-05-01-DGM.txt",
+   "bytes": 608736,
+   "sha256": "e68024eecb94908dde2d8166095c0b5f7134987a230bb514d29dd553e6466bd4",
+   "effective_date": "2013-05-01",
+   "source": "https://backup.academyruins.com/cr/cr-2013-05-01-DGM.txt"
+  },
+  {
+   "file": "cr-2013-07-13-M14.txt",
+   "bytes": 613764,
+   "sha256": "7818a3360edbdf9c2ef733c5726cd30f4ed7fd1cae5a42f56ee72fa94500f668",
+   "effective_date": "2013-07-13",
+   "source": "https://backup.academyruins.com/cr/cr-2013-07-13-M14.txt"
+  },
+  {
+   "file": "cr-2013-09-27-THS.txt",
+   "bytes": 616660,
+   "sha256": "607a6976b8ddf8d9a2cfa5a46d52f40b0f9565092fbef81647ede76639aba536",
+   "effective_date": "2013-09-27",
+   "source": "https://backup.academyruins.com/cr/cr-2013-09-27-THS.txt"
+  },
+  {
+   "file": "cr-2013-11-01-C13.txt",
+   "bytes": 617395,
+   "sha256": "fb3f269828fde277e62bba75c0704c101684798f40b960490a0ef3fbc286c0f6",
+   "effective_date": "2013-11-01",
+   "source": "https://backup.academyruins.com/cr/cr-2013-11-01-C13.txt"
+  },
+  {
+   "file": "cr-2014-02-01-BNG.txt",
+   "bytes": 624171,
+   "sha256": "603a5129ea9860321c817555c9333159867ab4074fffd74f18b960f47714b340",
+   "effective_date": "2014-02-01",
+   "source": "https://backup.academyruins.com/cr/cr-2014-02-01-BNG.txt"
+  },
+  {
+   "file": "cr-2014-05-01-JOU.txt",
+   "bytes": 630705,
+   "sha256": "443f91281263a59f60fd86828470f42ec5ea5049fd71008acd4bc80c5d7abf72",
+   "effective_date": "2014-05-01",
+   "source": "https://backup.academyruins.com/cr/cr-2014-05-01-JOU.txt"
+  },
+  {
+   "file": "cr-2014-06-01-CNS.txt",
+   "bytes": 641058,
+   "sha256": "1e522eded227ae8762f753b0a10c5e3d8ecb9e78bf5b94ec95288f83dfb548eb",
+   "effective_date": "2014-06-01",
+   "source": "https://backup.academyruins.com/cr/cr-2014-06-01-CNS.txt"
+  },
+  {
+   "file": "cr-2014-09-25-KTK.txt",
+   "bytes": 643472,
+   "sha256": "b48b00df72f0d9e5d0d7855ca65dbef791c2570cb76a03e1d872fef8b597a104",
+   "effective_date": "2014-09-25",
+   "source": "https://backup.academyruins.com/cr/cr-2014-09-25-KTK.txt"
+  },
+  {
+   "file": "cr-2015-01-23-FRF.txt",
+   "bytes": 648244,
+   "sha256": "547fd6695cec0c53c0193c1d64afe9bf3247af5fc26c3ae15394e8b82bb04be6",
+   "effective_date": "2015-01-23",
+   "source": "https://backup.academyruins.com/cr/cr-2015-01-23-FRF.txt"
+  },
+  {
+   "file": "cr-2015-03-27-DTK.txt",
+   "bytes": 650177,
+   "sha256": "60ad2b0be6573218a2d4bdbb5a7910ccec943e2c931727ce0cccfc5129a282eb",
+   "effective_date": "2015-03-27",
+   "source": "https://backup.academyruins.com/cr/cr-2015-03-27-DTK.txt"
+  },
+  {
+   "file": "cr-2015-07-17-ORI.txt",
+   "bytes": 652766,
+   "sha256": "032eed7ed134d0f23152239556ac8c530e35496791e3e802fb649a4366366f0c",
+   "effective_date": "2015-07-17",
+   "source": "https://backup.academyruins.com/cr/cr-2015-07-17-ORI.txt"
+  },
+  {
+   "file": "cr-2015-09-26-BFZ.txt",
+   "bytes": 656592,
+   "sha256": "af169cb58d2e13269d88dabc217a19663a48dcc2ea088c967d88a8fff60255cc",
+   "effective_date": "2015-09-26",
+   "source": "https://backup.academyruins.com/cr/cr-2015-09-26-BFZ.txt"
+  },
+  {
+   "file": "cr-2015-11-13-C15.txt",
+   "bytes": 657551,
+   "sha256": "5aa2c376cbd0ca5428968a465dfd154f5971515a5575ba58343e902e260622a1",
+   "effective_date": "2015-11-13",
+   "source": "https://backup.academyruins.com/cr/cr-2015-11-13-C15.txt"
+  },
+  {
+   "file": "cr-2016-01-16-OGW.txt",
+   "bytes": 658087,
+   "sha256": "6b4391f44c584db212a7551b93d6426c09c9b0f7483f445ed42723c5b73c4b21",
+   "effective_date": "2016-01-16",
+   "source": "https://backup.academyruins.com/cr/cr-2016-01-16-OGW.txt"
+  },
+  {
+   "file": "cr-2016-04-08-SOI.txt",
+   "bytes": 661885,
+   "sha256": "1b78b5edf200833f0357d26afcd7a96489657e91fda08a7a78c145eea8bd46c8",
+   "effective_date": "2016-04-08",
+   "source": "https://backup.academyruins.com/cr/cr-2016-04-08-SOI.txt"
+  },
+  {
+   "file": "cr-2016-07-22-EMN.txt",
+   "bytes": 676055,
+   "sha256": "547fec9ec9463d0764499a9db729e923660b86ce8561c47dd5ada4c2067d79b2",
+   "effective_date": "2016-07-22",
+   "source": "https://backup.academyruins.com/cr/cr-2016-07-22-EMN.txt"
+  },
+  {
+   "file": "cr-2016-08-26-CN2.txt",
+   "bytes": 679507,
+   "sha256": "473e858aa31e4ff420c9dcaeb11a6b1876fc69d041c5934dccafed73fb35d39c",
+   "effective_date": "2016-08-26",
+   "source": "https://backup.academyruins.com/cr/cr-2016-08-26-CN2.txt"
+  },
+  {
+   "file": "cr-2016-09-30-KLD.txt",
+   "bytes": 685013,
+   "sha256": "d88cb3a9e0b683a6b36a9a7c9648b990fdc4e734afc1f310baa13df61d36c355",
+   "effective_date": "2016-09-30",
+   "source": "https://backup.academyruins.com/cr/cr-2016-09-30-KLD.txt"
+  },
+  {
+   "file": "cr-2016-11-11-C16.txt",
+   "bytes": 687820,
+   "sha256": "df2b5ef82d4171e5dcbcf6ddff8d8034c8ef7b53b5b7419e0f532b1f9e811e7b",
+   "effective_date": "2016-11-11",
+   "source": "https://backup.academyruins.com/cr/cr-2016-11-11-C16.txt"
+  },
+  {
+   "file": "cr-2017-01-20-AER.txt",
+   "bytes": 690162,
+   "sha256": "994633007ab1325af8112d96d4b7f93b21e1d3bd51cef8c0b9c70be2ab20473c",
+   "effective_date": "2017-01-20",
+   "source": "https://backup.academyruins.com/cr/cr-2017-01-20-AER.txt"
+  },
+  {
+   "file": "cr-2017-04-28-AKH.txt",
+   "bytes": 694595,
+   "sha256": "90bed68ca99205f22d5b766d4d7b3b766eb8cbedb8dd90b85a42ab8b4abd2a59",
+   "effective_date": "2017-04-28",
+   "source": "https://backup.academyruins.com/cr/cr-2017-04-28-AKH.txt"
+  },
+  {
+   "file": "cr-2017-06-05-CMA.txt",
+   "bytes": 698397,
+   "sha256": "025cdaa74aad4939ba11880ed32395a8d5a3251dca44c08fa36c748c26ef9c29",
+   "effective_date": "2017-06-05",
+   "source": "https://backup.academyruins.com/cr/cr-2017-06-05-CMA.txt"
+  },
+  {
+   "file": "cr-2017-07-08-HOU.txt",
+   "bytes": 699962,
+   "sha256": "ee79f7a60d35d42444526511cd7f8c9400ca87b0c11c6071f4fbd8cfb2f03f95",
+   "effective_date": "2017-07-08",
+   "source": "https://backup.academyruins.com/cr/cr-2017-07-08-HOU.txt"
+  },
+  {
+   "file": "cr-2017-08-25-C17.txt",
+   "bytes": 703812,
+   "sha256": "05a1db764e48e3bfa392a12a51c16737f9c57a3dc97215b98b56ea7bd063200f",
+   "effective_date": "2017-08-25",
+   "source": "https://backup.academyruins.com/cr/cr-2017-08-25-C17.txt"
+  },
+  {
+   "file": "cr-2017-09-29-XLN.txt",
+   "bytes": 705610,
+   "sha256": "ef05444ef3880b348fdc63afb4e99076da1df1f93c113020b00a3c591de5cc97",
+   "effective_date": "2017-09-29",
+   "source": "https://backup.academyruins.com/cr/cr-2017-09-29-XLN.txt"
+  },
+  {
+   "file": "cr-2018-01-19-RIX.txt",
+   "bytes": 707817,
+   "sha256": "99fbb1cbc58271e53e84973ab4405dbdeb4c7f8bf47193244f270f8a0e6ae537",
+   "effective_date": "2018-01-19",
+   "source": "https://backup.academyruins.com/cr/cr-2018-01-19-RIX.txt"
+  },
+  {
+   "file": "cr-2018-04-27-DOM.txt",
+   "bytes": 709738,
+   "sha256": "9ea5188d84dc58a051c40961b8b440ba829bb1811b8a7fba50801b16bf177e2d",
+   "effective_date": "2018-04-27",
+   "source": "https://backup.academyruins.com/cr/cr-2018-04-27-DOM.txt"
+  },
+  {
+   "file": "cr-2018-06-08-BBD.txt",
+   "bytes": 712764,
+   "sha256": "e6877892d0540e449febb42b6a32cf2d3804914f2642228cc95e7936b45638f5",
+   "effective_date": "2018-06-08",
+   "source": "https://backup.academyruins.com/cr/cr-2018-06-08-BBD.txt"
+  },
+  {
+   "file": "cr-2018-07-13-M19.txt",
+   "bytes": 715606,
+   "sha256": "109a751efafaf9eb1545b5e783c369dd7627125fad248ea301eef21ca303d84c",
+   "effective_date": "2018-07-13",
+   "source": "https://backup.academyruins.com/cr/cr-2018-07-13-M19.txt"
+  },
+  {
+   "file": "cr-2018-10-05-GRN.txt",
+   "bytes": 720402,
+   "sha256": "b392299ed0e58674e29d2c539b7bac19d553eb357f702d3e87d5661f74ee7daf",
+   "effective_date": "2018-10-05",
+   "source": "https://backup.academyruins.com/cr/cr-2018-10-05-GRN.txt"
+  },
+  {
+   "file": "cr-2019-01-25-RNA.txt",
+   "bytes": 709826,
+   "sha256": "aa6082bb3db2013a347f86c149658256abbeda07c27f8441fb74a2dfca77c3de",
+   "effective_date": "2019-01-25",
+   "source": "https://backup.academyruins.com/cr/cr-2019-01-25-RNA.txt"
+  },
+  {
+   "file": "cr-2019-05-03-WAR.txt",
+   "bytes": 717112,
+   "sha256": "56ac39a026d5d7a085cd8f41bb1f12ef32d75a8d3814e4e929ba8df3e1aea72e",
+   "effective_date": "2019-05-03",
+   "source": "https://backup.academyruins.com/cr/cr-2019-05-03-WAR.txt"
+  },
+  {
+   "file": "cr-2019-06-14-MH1.txt",
+   "bytes": 726098,
+   "sha256": "719a50f524ea9d2d631c35a43e007aa2964edec363fe97c64f32b97db9511d45",
+   "effective_date": "2019-06-14",
+   "source": "https://backup.academyruins.com/cr/cr-2019-06-14-MH1.txt"
+  },
+  {
+   "file": "cr-2019-07-12-M20.txt",
+   "bytes": 728509,
+   "sha256": "60cf398099b71d3169c27c0771a6fedd6387944aadb7cba24016653cc0f91b54",
+   "effective_date": "2019-07-12",
+   "source": "https://backup.academyruins.com/cr/cr-2019-07-12-M20.txt"
+  },
+  {
+   "file": "cr-2019-08-23-C19.txt",
+   "bytes": 727988,
+   "sha256": "717dcb4e70a5901ee3b0e586917efdd7635030ee9971272080e180796a938187",
+   "effective_date": "2019-08-23",
+   "source": "https://backup.academyruins.com/cr/cr-2019-08-23-C19.txt"
+  },
+  {
+   "file": "cr-2019-10-04-ELD.txt",
+   "bytes": 741298,
+   "sha256": "9768793b2a2ad39b34fcd3b2533d0d3f755ab527c6966f30046a09a6b9676c63",
+   "effective_date": "2019-10-04",
+   "source": "https://backup.academyruins.com/cr/cr-2019-10-04-ELD.txt"
+  },
+  {
+   "file": "cr-2020-01-24-THB.txt",
+   "bytes": 743260,
+   "sha256": "bb996f2d6ab922c41c87de2519ea1c29fef35abeefa0f61284b0f5cf0008d3b2",
+   "effective_date": "2020-01-24",
+   "source": "https://backup.academyruins.com/cr/cr-2020-01-24-THB.txt"
+  },
+  {
+   "file": "cr-2020-04-17-IKO.txt",
+   "bytes": 748493,
+   "sha256": "9a33b2734c3eb6e4855fd14779b3eb57d03e9e48ed5a4f7f592881689bee6c7a",
+   "effective_date": "2020-04-17",
+   "source": "https://backup.academyruins.com/cr/cr-2020-04-17-IKO.txt"
+  },
+  {
+   "file": "cr-2020-06-01-IKO.txt",
+   "bytes": 756540,
+   "sha256": "9a44dfd6eb2bb8359e56603613eaba5134284186006fcf62d42884e6c5da42f1",
+   "effective_date": "2020-06-01",
+   "source": "https://backup.academyruins.com/cr/cr-2020-06-01-IKO.txt"
+  },
+  {
+   "file": "cr-2020-06-01-XX1.txt",
+   "bytes": 756540,
+   "sha256": "9a44dfd6eb2bb8359e56603613eaba5134284186006fcf62d42884e6c5da42f1",
+   "effective_date": "2020-06-01",
+   "source": "https://backup.academyruins.com/cr/cr-2020-06-01-XX1.txt"
+  },
+  {
+   "file": "cr-2020-07-03-M21.txt",
+   "bytes": 761852,
+   "sha256": "eb12c15d27cf5707a613560b822ad98be1c4cc324e84ab3f123c9451042c516e",
+   "effective_date": "2020-07-03",
+   "source": "https://backup.academyruins.com/cr/cr-2020-07-03-M21.txt"
+  },
+  {
+   "file": "cr-2020-08-07-2XM.txt",
+   "bytes": 763547,
+   "sha256": "c759acec09453ecffaf5b654a098c67c749a31089cea209ab4505b742ef1a052",
+   "effective_date": "2020-08-07",
+   "source": "https://backup.academyruins.com/cr/cr-2020-08-07-2XM.txt"
+  },
+  {
+   "file": "cr-2020-09-25-ZNR.txt",
+   "bytes": 762143,
+   "sha256": "3418b2e116ec42fa195089158e3a7b71e29e02cdfa9fd04a5b32c170f0a74df1",
+   "effective_date": "2020-09-25",
+   "source": "https://backup.academyruins.com/cr/cr-2020-09-25-ZNR.txt"
+  },
+  {
+   "file": "cr-2020-11-20-CMR.txt",
+   "bytes": 769283,
+   "sha256": "371682f569f74e43700cbc942bc39bc55ac34e4555e4d79faafb29091de140b4",
+   "effective_date": "2020-11-20",
+   "source": "https://backup.academyruins.com/cr/cr-2020-11-20-CMR.txt"
+  },
+  {
+   "file": "cr-2021-02-05-KHM.txt",
+   "bytes": 785871,
+   "sha256": "0cb3f7b523500613f872d9c4274ce222f0123e84cbd5e0f8b9e36ca976281652",
+   "effective_date": "2021-02-05",
+   "source": "https://backup.academyruins.com/cr/cr-2021-02-05-KHM.txt"
+  },
+  {
+   "file": "cr-2021-02-15-KHM.txt",
+   "bytes": 786921,
+   "sha256": "653bbaaf467d32dbaf264b5a60dfd4c6614fb0555e82d4b6b7a1ed4c086872a1",
+   "effective_date": "2021-02-15",
+   "source": "https://backup.academyruins.com/cr/cr-2021-02-15-KHM.txt"
+  },
+  {
+   "file": "cr-2021-02-15-XX2.txt",
+   "bytes": 786921,
+   "sha256": "653bbaaf467d32dbaf264b5a60dfd4c6614fb0555e82d4b6b7a1ed4c086872a1",
+   "effective_date": "2021-02-15",
+   "source": "https://backup.academyruins.com/cr/cr-2021-02-15-XX2.txt"
+  },
+  {
+   "file": "cr-2021-04-22-STX.txt",
+   "bytes": 788098,
+   "sha256": "96d21554ca1571ada641f1e6c3b24d14b6ab70b339262a081cce65700b4bf5d2",
+   "effective_date": "2021-04-22",
+   "source": "https://backup.academyruins.com/cr/cr-2021-04-22-STX.txt"
+  },
+  {
+   "file": "cr-2021-06-18-MH2.txt",
+   "bytes": 792954,
+   "sha256": "41f1674b20f3aefece31e02e70b42c58786530ddf3b75878b51491e8fada908c",
+   "effective_date": "2021-06-18",
+   "source": "https://backup.academyruins.com/cr/cr-2021-06-18-MH2.txt"
+  },
+  {
+   "file": "cr-2021-07-23-AFR.txt",
+   "bytes": 807270,
+   "sha256": "7137409be210651485d09ee18b77c2a91954ba50c8d456f9c3b103eed1558b61",
+   "effective_date": "2021-07-23",
+   "source": "https://backup.academyruins.com/cr/cr-2021-07-23-AFR.txt"
+  },
+  {
+   "file": "cr-2021-09-24-MID.txt",
+   "bytes": 808896,
+   "sha256": "8f84d0e85c8f0135802939647336e6f2c9b77f9465c1b3c68af33c5d6c068891",
+   "effective_date": "2021-09-24",
+   "source": "https://backup.academyruins.com/cr/cr-2021-09-24-MID.txt"
+  },
+  {
+   "file": "cr-2021-11-15-VOW.txt",
+   "bytes": 820534,
+   "sha256": "5a759a3be6a45b3e3b266fb7464399d66994b9bbaf7b83b49110309be2994f18",
+   "effective_date": "2021-11-19",
+   "source": "https://backup.academyruins.com/cr/cr-2021-11-15-VOW.txt"
+  },
+  {
+   "file": "cr-2022-02-18-NEO.txt",
+   "bytes": 815801,
+   "sha256": "bdbea16a244c0705b5a3456e8433115af059845336e60e5788d06a5dad216ab4",
+   "effective_date": "2022-02-18",
+   "source": "https://backup.academyruins.com/cr/cr-2022-02-18-NEO.txt"
+  },
+  {
+   "file": "cr-2022-04-29-SNC.txt",
+   "bytes": 823137,
+   "sha256": "602a62e817a609706a6b11e4fd263cad46ab6dda7a46affb7d3ba827cebc13bb",
+   "effective_date": "2022-04-29",
+   "source": "https://backup.academyruins.com/cr/cr-2022-04-29-SNC.txt"
+  },
+  {
+   "file": "cr-2022-06-10-CLB.txt",
+   "bytes": 831152,
+   "sha256": "82dbbdfac830bd42ae4f805beb84d40e1bca1fe40c9b2b004c9be14be6e56f14",
+   "effective_date": "2022-06-10",
+   "source": "https://backup.academyruins.com/cr/cr-2022-06-10-CLB.txt"
+  },
+  {
+   "file": "cr-2022-07-08-2X2.txt",
+   "bytes": 831734,
+   "sha256": "0b9163d1e03faad9272b8bdcc862ce05765bad58a6ec445de74911e1e7321738",
+   "effective_date": "2022-07-08",
+   "source": "https://backup.academyruins.com/cr/cr-2022-07-08-2X2.txt"
+  },
+  {
+   "file": "cr-2022-07-15.txt",
+   "bytes": 831722,
+   "sha256": "49c3f59da13f5879a16bcad7fb74a87b5c40df4083034e788429d979dbf5b735",
+   "effective_date": "2022-07-08",
+   "source": "https://backup.academyruins.com/cr/cr-2022-07-15.txt"
+  },
+  {
+   "file": "cr-2022-09-01.txt",
+   "bytes": 834983,
+   "sha256": "53b756d6bfc46b30b05caeb06c49e517111571ef233f28a87443e3b0117d33ab",
+   "effective_date": "2022-09-08",
+   "source": "https://backup.academyruins.com/cr/cr-2022-09-01.txt"
+  },
+  {
+   "file": "cr-2022-10-10.txt",
+   "bytes": 868962,
+   "sha256": "0aa3c9f283291a5eb02253798bf4c3f6d93cfec99e7b63411b4048ae89844903",
+   "effective_date": "2022-10-07",
+   "source": "https://backup.academyruins.com/cr/cr-2022-10-10.txt"
+  },
+  {
+   "file": "cr-2022-11-15.txt",
+   "bytes": 868584,
+   "sha256": "efd60a26f6c0dc147e443e180f83938b99ad1ea945adfde86e1b6bec332b9085",
+   "effective_date": "2022-11-18",
+   "source": "https://backup.academyruins.com/cr/cr-2022-11-15.txt"
+  },
+  {
+   "file": "cr-2023-02-04.txt",
+   "bytes": 870609,
+   "sha256": "504ecfe9e33c014bca5f4ac5d11f8dfd42ff0db6d1bead4ec919f22b164ef8b9",
+   "effective_date": "2023-02-03",
+   "source": "https://backup.academyruins.com/cr/cr-2023-02-04.txt"
+  },
+  {
+   "file": "cr-2023-04-08.txt",
+   "bytes": 885768,
+   "sha256": "58df2271441857e06790ae15d633df6537ada4c86e61a73dc82254196fec7c91",
+   "effective_date": "2023-04-14",
+   "source": "https://backup.academyruins.com/cr/cr-2023-04-08.txt"
+  },
+  {
+   "file": "cr-2023-06-15.txt",
+   "bytes": 889901,
+   "sha256": "f2cd6d211571f88be4ede63de27a8aef51b0ff8654ce71555fbcfa87321726f3",
+   "effective_date": "2023-06-16",
+   "source": "https://backup.academyruins.com/cr/cr-2023-06-15.txt"
+  },
+  {
+   "file": "cr-2023-08-29.txt",
+   "bytes": 896223,
+   "sha256": "655487beb47426aa23bdf7fa4fa6cac73f4ce4a07e065c708919c6e36c2fd168",
+   "effective_date": "2023-09-01",
+   "source": "https://backup.academyruins.com/cr/cr-2023-08-29.txt"
+  },
+  {
+   "file": "cr-2023-10-13.txt",
+   "bytes": 899882,
+   "sha256": "f08022dbc91d6f123f4223c70a0432f4bad244b887eb5accad88372d3c22d1de",
+   "effective_date": "2023-10-13",
+   "source": "https://backup.academyruins.com/cr/cr-2023-10-13.txt"
+  },
+  {
+   "file": "cr-2023-11-16.txt",
+   "bytes": 903398,
+   "sha256": "965f06c78a6f779341ae761f58f94f6353e212cd328f782ba43f45023bf66d70",
+   "effective_date": "2023-11-17",
+   "source": "https://backup.academyruins.com/cr/cr-2023-11-16.txt"
+  },
+  {
+   "file": "cr-2024-02-07.txt",
+   "bytes": 912953,
+   "sha256": "bdb36f39cf20cef9c32e5e435289f1d6ee39423b09b2b3cf852f5a171566184c",
+   "effective_date": "2024-02-02",
+   "source": "https://backup.academyruins.com/cr/cr-2024-02-07.txt"
+  },
+  {
+   "file": "cr-2024-03-06.txt",
+   "bytes": 914675,
+   "sha256": "5cc9ed798388a0ce10f18440ce305972bb37dadaf9289948a07f628c9da8621e",
+   "effective_date": "2024-03-08",
+   "source": "https://backup.academyruins.com/cr/cr-2024-03-06.txt"
+  },
+  {
+   "file": "cr-2024-04-11.txt",
+   "bytes": 920383,
+   "sha256": "72a416e9e4b0b1b4feb0e7b09c5e693eb0df3953382c22118fd8ab0637e09952",
+   "effective_date": "2024-04-12",
+   "source": "https://backup.academyruins.com/cr/cr-2024-04-11.txt"
+  },
+  {
+   "file": "cr-2024-06-11.txt",
+   "bytes": 921848,
+   "sha256": "9b1605a4b21a51b07b9cffdfb1120b205ee226ee234f4de7c325ce335712d3a5",
+   "effective_date": "2024-06-07",
+   "source": "https://backup.academyruins.com/cr/cr-2024-06-11.txt"
+  },
+  {
+   "file": "cr-2024-08-05.txt",
+   "bytes": 927141,
+   "sha256": "7bde9aef675e1b24ef7a832c878a30675c4d12846712d0069efba326a3dc0547",
+   "effective_date": "2024-07-30",
+   "source": "https://backup.academyruins.com/cr/cr-2024-08-05.txt"
+  },
+  {
+   "file": "cr-2024-09-18.txt",
+   "bytes": 934545,
+   "sha256": "8181fc92265d3b35546e6aa07da66ca0b71afde4aeeeb1d56f893568639c200b",
+   "effective_date": "2024-09-20",
+   "source": "https://backup.academyruins.com/cr/cr-2024-09-18.txt"
+  },
+  {
+   "file": "cr-2024-11-08.txt",
+   "bytes": 926916,
+   "sha256": "c7144e0c923efc04b6fd416847454d975151fb4325f9a1e689beb2d642f97d02",
+   "effective_date": "2024-11-08",
+   "source": "https://backup.academyruins.com/cr/cr-2024-11-08.txt"
+  },
+  {
+   "file": "cr-2025-02-06.txt",
+   "bytes": 930771,
+   "sha256": "64f006084e7d2933da5a51de03e4a314e1eef1564a185b2cd75a5fc45a48ddde",
+   "effective_date": "2025-02-07",
+   "source": "https://backup.academyruins.com/cr/cr-2025-02-06.txt"
+  },
+  {
+   "file": "cr-2025-04-03.txt",
+   "bytes": 937313,
+   "sha256": "136f4cbb5124892c6959a10a691d61b06e4cf8ae08356e744228856f0396d022",
+   "effective_date": "2025-04-04",
+   "source": "https://backup.academyruins.com/cr/cr-2025-04-03.txt"
+  },
+  {
+   "file": "cr-2025-06-04.txt",
+   "bytes": 940614,
+   "sha256": "0bcf658aa3c7283ef61bee7df5dc94d76e6a9a85f6a9d2dae8054cef36b81f78",
+   "effective_date": "2025-06-06",
+   "source": "https://backup.academyruins.com/cr/cr-2025-06-04.txt"
+  },
+  {
+   "file": "cr-2025-07-24.txt",
+   "bytes": 946202,
+   "sha256": "ab47e238f722a9f32cec4d1344969121f51f5afc4e60d886d49eccff9b132d56",
+   "effective_date": "2025-07-25",
+   "source": "https://backup.academyruins.com/cr/cr-2025-07-24.txt"
+  },
+  {
+   "file": "cr-2025-09-17.txt",
+   "bytes": 949389,
+   "sha256": "c9ca61ddb155322b7f9e19db7c55715395e5309edc1d227e30d4a17526ea8332",
+   "effective_date": "2025-09-19",
+   "source": "https://backup.academyruins.com/cr/cr-2025-09-17.txt"
+  },
+  {
+   "file": "cr-2025-11-18.txt",
+   "bytes": 953698,
+   "sha256": "6c6bfdabc87e22fb2f91adb66b955cefd1636569a437a2896c89c4c6c8177eda",
+   "effective_date": "2025-11-14",
+   "source": "https://backup.academyruins.com/cr/cr-2025-11-18.txt"
+  },
+  {
+   "file": "cr-2026-01-22.txt",
+   "bytes": 954507,
+   "sha256": "798bc525054d76e6e11de5fa1c74fd7e02ab3ae470e6b15c94f945d80f75034f",
+   "effective_date": "2026-01-16",
+   "source": "https://backup.academyruins.com/cr/cr-2026-01-22.txt"
+  },
+  {
+   "file": "cr-2026-02-23.txt",
+   "bytes": 956344,
+   "sha256": "ace175268c9cf042deb0cb8f3a1c014c01c24ffe663464a973b8d0da8e5189f4",
+   "effective_date": "2026-02-27",
+   "source": "https://backup.academyruins.com/cr/cr-2026-02-23.txt"
+  },
+  {
+   "file": "cr-2026-04-21.txt",
+   "bytes": 961735,
+   "sha256": "58bda045cbb55cca77192ae29f081ba72babdc077b87ab2d57cbef5459c68677",
+   "effective_date": "2026-04-17",
+   "source": "https://backup.academyruins.com/cr/cr-2026-04-21.txt"
+  },
+  {
+   "file": "cr-2026-06-28.txt",
+   "bytes": 966262,
+   "sha256": "e366ffd5bee87d6f676b939524b61a18dfe7822a15cbb22c5dbe565a58e07975",
+   "effective_date": "2026-06-19",
+   "source": "https://backup.academyruins.com/cr/cr-2026-06-28.txt"
+  },
+  {
+   "file": "cr-2026-08-03.txt",
+   "bytes": 976669,
+   "sha256": "2ed5f1bbb4f8771c84a6f2944a218428c6c5ccba21110a5d101b9a51a4c062b3",
+   "effective_date": "2026-08-07",
+   "source": "https://backup.academyruins.com/cr/cr-2026-08-03.txt"
+  },
+  {
+   "file": "cr-2026-09-22.txt",
+   "bytes": 977752,
+   "sha256": "8d860e451f20f38865b725b42d82feb714c725373dd8f3b32b8652b3eeb070ca",
+   "effective_date": "2026-09-25",
+   "source": "https://backup.academyruins.com/cr/cr-2026-09-22.txt"
+  },
+  {
+   "file": "cr-2026-11-05.txt",
+   "bytes": 976151,
+   "sha256": "d7cdcc11f2b7ab88b1164791dd0cafb6bf0c4e1f0863e0ee6abca2d3a7fb7674",
+   "effective_date": "2026-11-06",
+   "source": "https://backup.academyruins.com/cr/cr-2026-11-05.txt"
+  }
+ ],
+ "failures": []
+}

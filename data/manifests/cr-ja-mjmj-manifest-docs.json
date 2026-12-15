@@ -1,0 +1,922 @@
+{
+ "files": [
+  {
+   "file": "JPN_CR_20170929_0.html.JPN_CR_20180119_0.html.diff.html",
+   "bytes": 2209652,
+   "sha256": "fe491ca2b9fcbe9b0a5cc03f12e6236dab08516bf8677f1c7c5996840089101b",
+   "capture": "20180406183946",
+   "original": "http://mjmj.info/data/docs/JPN_CR_20170929_0.html.JPN_CR_20180119_0.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20180119_0.html",
+   "bytes": 1895625,
+   "sha256": "741b3e77b56ae95b71f49afeb0b931a2af5a64970eea2144c58323be13879af7",
+   "capture": "20180407083755",
+   "original": "http://mjmj.info/data/docs/JPN_CR_20180119_0.html"
+  },
+  {
+   "file": "JPN_CR_20180119_0.je.html",
+   "bytes": 2650518,
+   "sha256": "a58400b31dcf2142091360a1e548f3e02ed422afc6691b8a2f1d81817cfeac62",
+   "capture": "20180407064207",
+   "original": "http://mjmj.info/data/docs/JPN_CR_20180119_0.je.html"
+  },
+  {
+   "file": "JPN_CR_20180119_0.rb.html",
+   "bytes": 3734625,
+   "sha256": "f350bfeaf3353df92ae9559815c2eb22527f77470ccb7762a213bb782590d09a",
+   "capture": "20180406231117",
+   "original": "http://mjmj.info/data/docs/JPN_CR_20180119_0.rb.html"
+  },
+  {
+   "file": "JPN_CR_20180119_0.txt",
+   "bytes": 984337,
+   "sha256": "fb4cbd8e437faae138cadc598b1ffc54d02b7d464c88b4654a82fa9f87ac6e54",
+   "capture": "20180406233637",
+   "original": "http://mjmj.info/data/docs/JPN_CR_20180119_0.txt"
+  },
+  {
+   "file": "JPN_CR_20181005_1.html.JPN_CR_20190125_3.html.diff.html",
+   "bytes": 2266310,
+   "sha256": "9e919afc67e33a29ddfeec6db471f8ff9de641bca1e160f457d0332cc1fa80c3",
+   "capture": "20190411213019",
+   "original": "http://mjmj.info:80/data/docs/JPN_CR_20181005_1.html.JPN_CR_20190125_3.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20190125_3.html",
+   "bytes": 1941696,
+   "sha256": "251d962ac9026eef4998eb832ff9de04c62ca3b14392e115b137a929090d23e9",
+   "capture": "20190411213023",
+   "original": "http://mjmj.info:80/data/docs/JPN_CR_20190125_3.html"
+  },
+  {
+   "file": "JPN_CR_20190125_3.html.JPN_CR_20190503_0.html.diff.html",
+   "bytes": 2269165,
+   "sha256": "01d7f91fbcdbacbf2a6c96d3714eafa944099cdb4e5bb48c4b9d2e76ab65fe93",
+   "capture": "20190523031357",
+   "original": "http://mjmj.info:80/data/docs/JPN_CR_20190125_3.html.JPN_CR_20190503_0.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20190125_3.je.html",
+   "bytes": 2713452,
+   "sha256": "77d90336018bb990094cfbdf8321b04fdd602b52e5b44d405db7088c610bf39a",
+   "capture": "20190411213029",
+   "original": "http://mjmj.info:80/data/docs/JPN_CR_20190125_3.je.html"
+  },
+  {
+   "file": "JPN_CR_20190125_3.txt",
+   "bytes": 1009582,
+   "sha256": "46e1e8f6986798e9bcfcadc376280cd807d0033b0ab1d370d48a8c86f5154a7a",
+   "capture": "20190411213038",
+   "original": "http://mjmj.info:80/data/docs/JPN_CR_20190125_3.txt"
+  },
+  {
+   "file": "JPN_CR_20190503_0.html",
+   "bytes": 1945988,
+   "sha256": "17b65f0d0460299dcb39cc9b55927299d7bbd98d61d2b411da1eb63e815d6414",
+   "capture": "20190523031402",
+   "original": "http://mjmj.info:80/data/docs/JPN_CR_20190503_0.html"
+  },
+  {
+   "file": "JPN_CR_20190503_0.je.html",
+   "bytes": 2725059,
+   "sha256": "5141992c2ce692e728e2be5d849909f2c4d7b2dcc77481e1c291da012a8b0a7d",
+   "capture": "20190523031407",
+   "original": "http://mjmj.info:80/data/docs/JPN_CR_20190503_0.je.html"
+  },
+  {
+   "file": "JPN_CR_20190503_0.rb.html",
+   "bytes": 3841788,
+   "sha256": "21609f3fa8cb6d1b3938f239d5a1d43a92a8799d47f05ec304603f8ea1eb2bb7",
+   "capture": "20190523031413",
+   "original": "http://mjmj.info:80/data/docs/JPN_CR_20190503_0.rb.html"
+  },
+  {
+   "file": "JPN_CR_20190503_0.txt",
+   "bytes": 1011968,
+   "sha256": "e1c3103e9578a9f4b5038a2b0198d966f7cbbaf0999ec9bcec8e00f7bb880768",
+   "capture": "20190523031417",
+   "original": "http://mjmj.info:80/data/docs/JPN_CR_20190503_0.txt"
+  },
+  {
+   "file": "JPN_CR_20190614_0.html.JPN_CR_20190712_0.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "6307f25fed5b218b2471734fabb9db2d98dd95932571f0b2cabe4bf1617e8319",
+   "capture": "20190722185642",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20190614_0.html.JPN_CR_20190712_0.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20190712_0.html",
+   "bytes": 1048576,
+   "sha256": "378d9f64f7d5e1f574f0adca48ab2b3f619a64c3dc0f59d7663b1eff58c71eae",
+   "capture": "20190722191834",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20190712_0.html"
+  },
+  {
+   "file": "JPN_CR_20190712_0.je.html",
+   "bytes": 1048576,
+   "sha256": "11d7676e09bd01fe208f299714488267f5f7e50bded1ca2dbd56e0463d6ce39e",
+   "capture": "20190722183041",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20190712_0.je.html"
+  },
+  {
+   "file": "JPN_CR_20190712_0.rb.html",
+   "bytes": 1048576,
+   "sha256": "287d72c00395538da0c224b94ad5548676183934e49b26a56d361223f89857dd",
+   "capture": "20190722191618",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20190712_0.rb.html"
+  },
+  {
+   "file": "JPN_CR_20190712_0.txt",
+   "bytes": 703156,
+   "sha256": "4c1047642311a5a9aebf9829049124bfb5b5b066a13e96a393f0822f38136944",
+   "capture": "20190722181218",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20190712_0.txt"
+  },
+  {
+   "file": "JPN_CR_20190823_1.html.JPN_CR_20191004_0.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "d148367cc183d839e11b751ab4bffd5e1f6692431b50965486533ea3e5189fd9",
+   "capture": "20191115070119",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20190823_1.html.JPN_CR_20191004_0.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20191004_0.html",
+   "bytes": 1048576,
+   "sha256": "5a015c0b676727f75d20ec964557de6c80424483a95431e20095fcf167cc5f5e",
+   "capture": "20191115074658",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20191004_0.html"
+  },
+  {
+   "file": "JPN_CR_20191004_0.je.html",
+   "bytes": 1048576,
+   "sha256": "a5a159fb42079b1e77ddad60dc1346947a53f960aac23bce123e1d7226ca1fa7",
+   "capture": "20191117105102",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20191004_0.je.html"
+  },
+  {
+   "file": "JPN_CR_20191004_0.rb.html",
+   "bytes": 1048576,
+   "sha256": "08bb7d3f6aee745a7580c6f2607c8a2bb058f85e6a5bac2cac35c0c16041a8be",
+   "capture": "20191115084430",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20191004_0.rb.html"
+  },
+  {
+   "file": "JPN_CR_20191004_0.txt",
+   "bytes": 1035894,
+   "sha256": "cf5b2b64cef3d00c7871a1945a8de2963370bdc36770b32ae0e2770935e6604f",
+   "capture": "20191115080314",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20191004_0.txt"
+  },
+  {
+   "file": "JPN_CR_20200925_1.html",
+   "bytes": 2056515,
+   "sha256": "9cf4c4a57621ae03244ddacee579cc1c20f97349512dc82e269b904612a5b456",
+   "capture": "20201101051953",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20200925_1.html"
+  },
+  {
+   "file": "JPN_CR_20200925_1.html.JPN_CR_20201120_0.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "a2f13913385e07ed183b954c258a66092e3dbb4375712e50a4380f975488dad7",
+   "capture": "20210119024542",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20200925_1.html.JPN_CR_20201120_0.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20201120_0.html.JPN_CR_20210202_1.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "c6fd3196d9f5d62d6b8925f0113031124eb828c44214c7c5d33d468c0862ac89",
+   "capture": "20210302080004",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20201120_0.html.JPN_CR_20210202_1.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20201120_0.je.html",
+   "bytes": 1048576,
+   "sha256": "9d9567ac49f76a8c68d0e696bf444b1ce0842a3055775117d2edb2b4fcfad7ac",
+   "capture": "20210119014617",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20201120_0.je.html"
+  },
+  {
+   "file": "JPN_CR_20201120_0.txt",
+   "bytes": 747148,
+   "sha256": "9113e981e08bc39f0fa5f6cb6dbe05f16928a39b7b0590b3a8c7f7e8326c4994",
+   "capture": "20210119011244",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20201120_0.txt"
+  },
+  {
+   "file": "JPN_CR_20201120_0.u8.txt",
+   "bytes": 1048576,
+   "sha256": "2593a9d0e593ef91372a2b0ad10c1b789308bfce94d6373a7de6c848669976d1",
+   "capture": "20210119023458",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20201120_0.u8.txt"
+  },
+  {
+   "file": "JPN_CR_20210202_1.html",
+   "bytes": 2100612,
+   "sha256": "8f5dc31cfa5b30be717a0fde3daf4ebea95d92612f10b627471f9fee64725ceb",
+   "capture": "20210409034014",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210202_1.html"
+  },
+  {
+   "file": "JPN_CR_20210202_1.html.JPN_CR_20210422_1.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "3413633813c4a23bd3c6948fc1fa447c75ee3a61e446d2d8b0ae7c8ecfdec497",
+   "capture": "20210624060947",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210202_1.html.JPN_CR_20210422_1.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20210202_1.je.html",
+   "bytes": 1048576,
+   "sha256": "aaf0cbda30c8a01eaa61fefb086f77fac98f321f78150ce1548e490c009c2c33",
+   "capture": "20210302080331",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210202_1.je.html"
+  },
+  {
+   "file": "JPN_CR_20210202_1.rb.html",
+   "bytes": 1048576,
+   "sha256": "c9999883a33972aebd1db918eab38a2a034f42afb310365b042cd519196d2518",
+   "capture": "20210302080232",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210202_1.rb.html"
+  },
+  {
+   "file": "JPN_CR_20210202_1.txt",
+   "bytes": 755730,
+   "sha256": "abe29fc47de85aebd620d238709320073608563f61a9af721c60595e71d652a6",
+   "capture": "20210302072754",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210202_1.txt"
+  },
+  {
+   "file": "JPN_CR_20210202_1.u8.txt",
+   "bytes": 1048576,
+   "sha256": "6400cf213bea9c63a3d0dcdc62b19519934bc76f70b78f1533e40fdf07f91d9a",
+   "capture": "20210302065520",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210202_1.u8.txt"
+  },
+  {
+   "file": "JPN_CR_20210422_0.html",
+   "bytes": 2105779,
+   "sha256": "dbea814224b26f66ff463bc05ac02503652ac11ae16e41105b943ead3718af0d",
+   "capture": "20210511150844",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210422_0.html"
+  },
+  {
+   "file": "JPN_CR_20210422_0.u8.txt",
+   "bytes": 1099158,
+   "sha256": "ced22fdb8ab273a407bc4ca79388f7dca2ba8fe3c9eb55bc63370b775a20184e",
+   "capture": "20210515074648",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210422_0.u8.txt"
+  },
+  {
+   "file": "JPN_CR_20210422_1.html",
+   "bytes": 1048576,
+   "sha256": "a60712046550352ed889b15ac602c619abe9647b2f9525a1f15b305b5b6cf824",
+   "capture": "20210624054848",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210422_1.html"
+  },
+  {
+   "file": "JPN_CR_20210422_1.je.html",
+   "bytes": 1048576,
+   "sha256": "d44f3c18ec442883bc03f0868cac8945289de866e7155337d90b9d81bb02f99e",
+   "capture": "20210624064245",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210422_1.je.html"
+  },
+  {
+   "file": "JPN_CR_20210422_1.rb.html",
+   "bytes": 1048576,
+   "sha256": "179c10ed2cacda442e2ac5a6f2d854465e98a342c8789f652778e9a41c883765",
+   "capture": "20210624064209",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210422_1.rb.html"
+  },
+  {
+   "file": "JPN_CR_20210422_1.txt",
+   "bytes": 759405,
+   "sha256": "7e42f11e8e67ec301ea73597c9883a021aa0ada2d2478cb2fbed6d704ad047e6",
+   "capture": "20210624060548",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210422_1.txt"
+  },
+  {
+   "file": "JPN_CR_20210422_1.u8.txt",
+   "bytes": 1048576,
+   "sha256": "673e0778109cb775ce0145625b75dabb1db29593da55ea00b6f119743467afe5",
+   "capture": "20210624051811",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210422_1.u8.txt"
+  },
+  {
+   "file": "JPN_CR_20210618_0.html",
+   "bytes": 2141268,
+   "sha256": "c6fe54261f94d8a1d0fc465023da168b9402d4c7953152dcd544d7a7a1fce391",
+   "capture": "20210709170131",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210618_0.html"
+  },
+  {
+   "file": "JPN_CR_20210712_1.html",
+   "bytes": 2178129,
+   "sha256": "11a5be57e7e15a21c3cedc3f6a6512dfa4595a0b580042e28e1c5138d3782ed4",
+   "capture": "20210811000935",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210712_1.html"
+  },
+  {
+   "file": "JPN_CR_20210712_1.html.JPN_CR_20210922_1.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "4dc23bb5cc0687005bcf5485b0c83e5eaf2838e8259e00b376e8343896cefe2e",
+   "capture": "20211019030504",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210712_1.html.JPN_CR_20210922_1.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20210922_1.html",
+   "bytes": 1048576,
+   "sha256": "00a19830ebb37ebce9dfd80260b6fdc7c98a51057e2ef14602af04f165ce1a01",
+   "capture": "20211019013433",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210922_1.html"
+  },
+  {
+   "file": "JPN_CR_20210922_1.html.JPN_CR_20211119_1.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "6bd5f10cc8ef8478bba452cada8ae0182e381ff7e9785dc8913f06299a6c2bf0",
+   "capture": "20211203071140",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210922_1.html.JPN_CR_20211119_1.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20210922_1.je.html",
+   "bytes": 1048576,
+   "sha256": "3e5adca9162b7a292000d95d0fa756c112a7bcdd09884a8bd666b742470843a5",
+   "capture": "20211019023403",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210922_1.je.html"
+  },
+  {
+   "file": "JPN_CR_20210922_1.rb.html",
+   "bytes": 1048576,
+   "sha256": "b36d3450eed0b7203912d309b126d387a543649ea09c450c825e1d5006a2b0d0",
+   "capture": "20211019023324",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210922_1.rb.html"
+  },
+  {
+   "file": "JPN_CR_20210922_1.txt",
+   "bytes": 786213,
+   "sha256": "3f7e009fcb901d4a8e6a3cf96e9da279f89cc5a149d9d7127b1c413214f46bb9",
+   "capture": "20211019015231",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210922_1.txt"
+  },
+  {
+   "file": "JPN_CR_20210922_1.u8.txt",
+   "bytes": 1048576,
+   "sha256": "8c8f6816e8879777d4ee040316ddd4f8c4876131c20c9297bc9464b0ac68c438",
+   "capture": "20211019032532",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20210922_1.u8.txt"
+  },
+  {
+   "file": "JPN_CR_20211119_1.html",
+   "bytes": 1048576,
+   "sha256": "26e7c1f5c9f983066f7e948f3a47aa65be5cf824a4ea24d87b23912065f92305",
+   "capture": "20211203064409",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20211119_1.html"
+  },
+  {
+   "file": "JPN_CR_20211119_1.je.html",
+   "bytes": 1048576,
+   "sha256": "8d07afc93af62a5fccf0c5d47118f769f5f134794240d50746e0055fde69de08",
+   "capture": "20211203073658",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20211119_1.je.html"
+  },
+  {
+   "file": "JPN_CR_20211119_1.rb.html",
+   "bytes": 1048576,
+   "sha256": "f044cd38a747679ff457db582d402f93c12abd8749f5cf28f043e75ca0900a5f",
+   "capture": "20211203073623",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20211119_1.rb.html"
+  },
+  {
+   "file": "JPN_CR_20211119_1.txt",
+   "bytes": 789860,
+   "sha256": "a520334aa9e194d4fa56d3ad3d35a65455efaad1273a1044217406be73854547",
+   "capture": "20211203070158",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20211119_1.txt"
+  },
+  {
+   "file": "JPN_CR_20211119_1.u8.txt",
+   "bytes": 1048576,
+   "sha256": "aacf1cf5a14b06a641b46c4dfef93fb44034f7e5f29e57affeaafe48cc0108bd",
+   "capture": "20211203061542",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20211119_1.u8.txt"
+  },
+  {
+   "file": "JPN_CR_20220218_0.html.JPN_CR_20220429_0.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "381488a8f305cdfe1f7047a7628d8499465a76ba1ba8d53c50b62c436a2f0720",
+   "capture": "20220526030034",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220218_0.html.JPN_CR_20220429_0.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20220429_0.html",
+   "bytes": 1048576,
+   "sha256": "8ef50231aa45f58937e07f9b6b49b71dd7400ad7d7f37de865e4aad6b43cd507",
+   "capture": "20220526023856",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220429_0.html"
+  },
+  {
+   "file": "JPN_CR_20220429_0.je.html",
+   "bytes": 1048576,
+   "sha256": "bf08c5b5dfcec3bde177c171fa44c8f315918c771a42a17ea9be43c7d8fca7f7",
+   "capture": "20220526011501",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220429_0.je.html"
+  },
+  {
+   "file": "JPN_CR_20220429_0.rb.html",
+   "bytes": 1048576,
+   "sha256": "c436d01fc2fa19c23ad14d60169e9ac62fee6efc9bdf14fa4e8205dceaa52f41",
+   "capture": "20220526011328",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220429_0.rb.html"
+  },
+  {
+   "file": "JPN_CR_20220429_0.txt",
+   "bytes": 799819,
+   "sha256": "c6d9cb1db93fafdd43e6bb93725316c3783f86e2f0b520d977ad5eafee8f1dc3",
+   "capture": "20220526025632",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220429_0.txt"
+  },
+  {
+   "file": "JPN_CR_20220610_1.html",
+   "bytes": 1048576,
+   "sha256": "f17fd85b31d60d367b5e377ab8743f6319d13884ea44e7b93a9073abe4e16ad9",
+   "capture": "20220628120707",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220610_1.html"
+  },
+  {
+   "file": "JPN_CR_20220610_1.html.JPN_CR_20220708_0.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "bf96bbdc95f019b88a6ca1efccc7a66ae55889a9561d69776ca0b011fd880cca",
+   "capture": "20220818035823",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220610_1.html.JPN_CR_20220708_0.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20220610_1.je.html",
+   "bytes": 1048576,
+   "sha256": "d1a3ddc4c51dd910d527100da1ae1292c311f6f839813c809b9dcd50324a5c8b",
+   "capture": "20220628125741",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220610_1.je.html"
+  },
+  {
+   "file": "JPN_CR_20220610_1.rb.html",
+   "bytes": 1048576,
+   "sha256": "4b3c514ac743f99ecaa698b86e1e83dc16d103b8b86cf58314bf4a5253bde03e",
+   "capture": "20220628125655",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220610_1.rb.html"
+  },
+  {
+   "file": "JPN_CR_20220610_1.txt",
+   "bytes": 807894,
+   "sha256": "37152cc3269551f94632573269f729a78e771cca22d865374ee2c883bdcf6602",
+   "capture": "20220628122311",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220610_1.txt"
+  },
+  {
+   "file": "JPN_CR_20220708_0.html",
+   "bytes": 2265382,
+   "sha256": "fa04aa3d34bcffd51661314a5264a4795f92f7ff714ae23b2df8217592c6168b",
+   "capture": "20220901090950",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220708_0.html"
+  },
+  {
+   "file": "JPN_CR_20220708_0.html.JPN_CR_20220908_0.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "d03450842aa163fb762514618ae6da73e9bec004445924f04848a9b021ed697c",
+   "capture": "20221007015737",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220708_0.html.JPN_CR_20220908_0.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20220708_0.je.html",
+   "bytes": 1048576,
+   "sha256": "884420140a1635b6e7b8489c5b855ddddd11e056865a8df11adc15c2758b7550",
+   "capture": "20220818053732",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220708_0.je.html"
+  },
+  {
+   "file": "JPN_CR_20220708_0.rb.html",
+   "bytes": 1048576,
+   "sha256": "b58c7891932899aae2c2dd7b5b9daf0eace1967dacfeef61f6fff72280bff69d",
+   "capture": "20220818053656",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220708_0.rb.html"
+  },
+  {
+   "file": "JPN_CR_20220708_0.txt",
+   "bytes": 806741,
+   "sha256": "9039aaa9c288d55ff917dbc456721ae1f59a0106efcbdc579977e66ad505a7d7",
+   "capture": "20220818050346",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220708_0.txt"
+  },
+  {
+   "file": "JPN_CR_20220908_0.html",
+   "bytes": 1048576,
+   "sha256": "60e2f5dcc9eaf362acab9fcb511fb727421098b165a706a3bdb2685102d9034e",
+   "capture": "20221007030702",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220908_0.html"
+  },
+  {
+   "file": "JPN_CR_20220908_0.je.html",
+   "bytes": 1048576,
+   "sha256": "8bbaff32047cc28069a07a3eee2d8410fe25cdcf5e858b7d7fb76c141866d17d",
+   "capture": "20221007014735",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220908_0.je.html"
+  },
+  {
+   "file": "JPN_CR_20220908_0.rb.html",
+   "bytes": 1048576,
+   "sha256": "0124258dc3166f27fba56eb7da8290b1651b79e913bbbe4dcacbd0d9c1a5ee78",
+   "capture": "20221007014436",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220908_0.rb.html"
+  },
+  {
+   "file": "JPN_CR_20220908_0.txt",
+   "bytes": 809881,
+   "sha256": "818028195d05bc2c477e9069a6871d5a7d9a40f7b7ca80a5ad47b907ed24e37d",
+   "capture": "20221007032247",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20220908_0.txt"
+  },
+  {
+   "file": "JPN_CR_20221007_0.html.JPN_CR_20221118_0.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "b958c6bb2a214330b2832af3fca750e40f4cae76f592712362651fe8e2be8cc0",
+   "capture": "20221205165431",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20221007_0.html.JPN_CR_20221118_0.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20221118_0.html",
+   "bytes": 2360453,
+   "sha256": "5e7aad8317031f0d6edd2ace7dc63207eb9ecb4ce491a86d1cc29dd859df64ae",
+   "capture": "20230204052127",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20221118_0.html"
+  },
+  {
+   "file": "JPN_CR_20221118_0.html.JPN_CR_20230203_0.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "9cbabcd793d136643efb3e748db366b6c5efd7edd39b515658b9d89e6f682628",
+   "capture": "20230401164140",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20221118_0.html.JPN_CR_20230203_0.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20221118_0.je.html",
+   "bytes": 1048576,
+   "sha256": "113799d2d0e312c711e9ec99d28f9e857ddf671c227050405fb1ef42f4c7333f",
+   "capture": "20221205191117",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20221118_0.je.html"
+  },
+  {
+   "file": "JPN_CR_20221118_0.rb.html",
+   "bytes": 1048576,
+   "sha256": "7f6842a8210052dc4be38e196d228083727fa886bf714aa7df5f44e3e4ed6c68",
+   "capture": "20221205191023",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20221118_0.rb.html"
+  },
+  {
+   "file": "JPN_CR_20221118_0.txt",
+   "bytes": 842760,
+   "sha256": "dec16671715b505a225a2b83ba00bebfc0d1da1dca8f5292d908fd28fb6f7e7b",
+   "capture": "20221205183144",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20221118_0.txt"
+  },
+  {
+   "file": "JPN_CR_20230203_0.html",
+   "bytes": 2366640,
+   "sha256": "21dda631b1572a4487c6edd0ea70a88992c4779023c72d0ba60f3cfea03fd4e2",
+   "capture": "20230404144404",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20230203_0.html"
+  },
+  {
+   "file": "JPN_CR_20230203_0.je.html",
+   "bytes": 1048576,
+   "sha256": "52be571ea4f4535972a0b63a14f241f183a406373594a970cabf5efb0ec29b55",
+   "capture": "20230401171534",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20230203_0.je.html"
+  },
+  {
+   "file": "JPN_CR_20230203_0.rb.html",
+   "bytes": 1048576,
+   "sha256": "8ff78f179dc96bafa6aa850510701ea0ce62bd5f1bdf75a91ab89ef57df3ab88",
+   "capture": "20230401171417",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20230203_0.rb.html"
+  },
+  {
+   "file": "JPN_CR_20230203_0.txt",
+   "bytes": 844799,
+   "sha256": "1f1f9fbc06c2ab20e1b6e0faa6d1cb2ffe8ad400508f27d23ca52e106fa2242d",
+   "capture": "20230401163126",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20230203_0.txt"
+  },
+  {
+   "file": "JPN_CR_20230203_1.html.JPN_CR_20230414_1.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "03320bc712fd0d876c2d1695434fa8d2b2deae38864090ad1b9f3851ad8e6cb1",
+   "capture": "20230528200940",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20230203_1.html.JPN_CR_20230414_1.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20230414_1.html",
+   "bytes": 1048576,
+   "sha256": "6725f8cbaca86f3287b0f486817685e50aebab324a3c7736c456d564b2cb9a9c",
+   "capture": "20230528201319",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20230414_1.html"
+  },
+  {
+   "file": "JPN_CR_20230414_1.je.html",
+   "bytes": 1048576,
+   "sha256": "a3f596dfd026abba8c596f7c7591f47e65146d0f53f8d3c6071a8333c3a15e80",
+   "capture": "20230528183934",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20230414_1.je.html"
+  },
+  {
+   "file": "JPN_CR_20230414_1.rb.html",
+   "bytes": 1048576,
+   "sha256": "7e7041c24ca530a469ea3b983ad11487d6fba2f3ec840e7fe73842a79e47d4f2",
+   "capture": "20230528183815",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20230414_1.rb.html"
+  },
+  {
+   "file": "JPN_CR_20230414_1.txt",
+   "bytes": 858494,
+   "sha256": "c8f65f7eea9ba7e6d6bf599c0cb451c246c462283de54ee9fe5929e8339537c3",
+   "capture": "20230528203006",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20230414_1.txt"
+  },
+  {
+   "file": "JPN_CR_20230616_0.html.JPN_CR_20230901_0.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "b8af859c2b3025fac39023074484c4e05773b181005415b58ae839bb24a9441d",
+   "capture": "20230923235759",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20230616_0.html.JPN_CR_20230901_0.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20230901_0.html",
+   "bytes": 1048576,
+   "sha256": "d3981bae017f2b8efb3276e897ba390d0a6eec3bfdcff80195cefa218799bb77",
+   "capture": "20230923232914",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20230901_0.html"
+  },
+  {
+   "file": "JPN_CR_20230901_0.je.html",
+   "bytes": 1048576,
+   "sha256": "6d0d4b437d80b07b153965b9e724fd0084f1e8b88735dc0dd60d076556238aa7",
+   "capture": "20230924003920",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20230901_0.je.html"
+  },
+  {
+   "file": "JPN_CR_20231013_0.html.JPN_CR_20231117_0.html.diff.html",
+   "bytes": 2864081,
+   "sha256": "46d02e2ff7f60eae2a3bf5bcd907a0f6d2ab032e3e434abdf1f361d5ff3c39c4",
+   "capture": "20260214195025",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20231013_0.html.JPN_CR_20231117_0.html.diff.html"
+  },
+  {
+   "file": "JPN_CR_20231117_0.html",
+   "bytes": 2853543,
+   "sha256": "32bc9579e0f9f9fcbcfdecfb72396833853e868a6be32630fb59dad8533cf489",
+   "capture": "20260314094110",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20231117_0.html"
+  },
+  {
+   "file": "JPN_CR_20231117_0.je.html",
+   "bytes": 3831153,
+   "sha256": "1c5329bf46baed2cd32ecaa87bc889f66591d098a9c18907a4058d4eac0c316c",
+   "capture": "20251018111753",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20231117_0.je.html"
+  },
+  {
+   "file": "JPN_CR_20231117_0.rb.html",
+   "bytes": 5242880,
+   "sha256": "506570379c83f968ba3d16820b35d339032eedc2c34c98a7f28ec5d4d4a94e35",
+   "capture": "20260121013427",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20231117_0.rb.html"
+  },
+  {
+   "file": "JPN_CR_20231117_0.txt",
+   "bytes": 1270743,
+   "sha256": "124b38e779296a9b29309ffd808519998b30137f7757138a14dcae8069757c35",
+   "capture": "20251112143605",
+   "original": "https://mjmj.info/data/docs/JPN_CR_20231117_0.txt"
+  },
+  {
+   "file": "MagicCompRules.20170925.html.MagicCompRules.20180119.html.diff.html",
+   "bytes": 1870376,
+   "sha256": "a7b905acf1fadc0a0d7642078018c9b1c9a6ea6ff5ba60ff6fd15427fd78618c",
+   "capture": "20180407022418",
+   "original": "http://mjmj.info/data/docs/MagicCompRules.20170925.html.MagicCompRules.20180119.html.diff.html"
+  },
+  {
+   "file": "MagicCompRules.20180119.html",
+   "bytes": 1860692,
+   "sha256": "ba4e0308389b64cce7fe9b7cb4bb782e3a04898535ebbcf3f0ff0ec4e4cd4105",
+   "capture": "20180406214807",
+   "original": "http://mjmj.info/data/docs/MagicCompRules.20180119.html"
+  },
+  {
+   "file": "MagicCompRules.20190125.html",
+   "bytes": 1900511,
+   "sha256": "840b3f8adeb858457eefc3c5c21ecc53c89a161f895d64a9f9ae8247fdd8acf1",
+   "capture": "20190411213242",
+   "original": "http://mjmj.info:80/data/docs/MagicCompRules.20190125.html"
+  },
+  {
+   "file": "MagicCompRules.20190125.html.MagicCompRules.20190503.html.diff.html",
+   "bytes": 1926484,
+   "sha256": "9a4eaa96e76d18d36294ed72309d867d841de9a0aa2e043b589fdaae68a3d18d",
+   "capture": "20190523031508",
+   "original": "http://mjmj.info:80/data/docs/MagicCompRules.20190125.html.MagicCompRules.20190503.html.diff.html"
+  },
+  {
+   "file": "MagicCompRules.20190503.html",
+   "bytes": 1908027,
+   "sha256": "f4db886782922588b0efa5b09906db428eee6a6b96d2b5823f2cbefa69ad5901",
+   "capture": "20190523031513",
+   "original": "http://mjmj.info:80/data/docs/MagicCompRules.20190503.html"
+  },
+  {
+   "file": "MagicCompRules.20190614.html.MagicCompRules.20190712.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "71afa945b70dd8c65a78cde200122a2bdfb70792551d9c0f949136ad227ed393",
+   "capture": "20190722180520",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20190614.html.MagicCompRules.20190712.html.diff.html"
+  },
+  {
+   "file": "MagicCompRules.20190712.html",
+   "bytes": 1048576,
+   "sha256": "dde71313e10a9369b2208ef69783a9c3543f489b05332aec98a686439adaabad",
+   "capture": "20190722184220",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20190712.html"
+  },
+  {
+   "file": "MagicCompRules.20190823.html.MagicCompRules.20191004.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "1e5e8f4e4fe6a3e31fbf6a94d27067fe53e333d6407d0393fd9db56846b6c84d",
+   "capture": "20191117100159",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20190823.html.MagicCompRules.20191004.html.diff.html"
+  },
+  {
+   "file": "MagicCompRules.20191004.html",
+   "bytes": 1048576,
+   "sha256": "8e4e9e2ad6542fd9f98c6ffc3c0bf1ee80a43c972f104e992809c01ef265516e",
+   "capture": "20191117105208",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20191004.html"
+  },
+  {
+   "file": "MagicCompRules.20200925.html.MagicCompRules.20201120.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "63524d7f4023ca6cf07cbcb685715a5a50855a22b1530b6b8c3f306d10bce3e2",
+   "capture": "20210119013913",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20200925.html.MagicCompRules.20201120.html.diff.html"
+  },
+  {
+   "file": "MagicCompRules.20201120.html",
+   "bytes": 1048576,
+   "sha256": "84446da7edc564fa63f73c14d8b9dae6a04e78c74e45232d5d331c0b5d24990a",
+   "capture": "20210119015819",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20201120.html"
+  },
+  {
+   "file": "MagicCompRules.20210202.html",
+   "bytes": 1048576,
+   "sha256": "4872b8cebb9c4c151b52c73fc7b3d155bdc93dd9ff6f0f84b62c05370239ff58",
+   "capture": "20210302071725",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20210202.html"
+  },
+  {
+   "file": "MagicCompRules.20210202.html.MagicCompRules.20210422.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "83037a430b4c05520c606e2cd5908edc3ca88f726cf5456f82809d42ae316f51",
+   "capture": "20210624054202",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20210202.html.MagicCompRules.20210422.html.diff.html"
+  },
+  {
+   "file": "MagicCompRules.20210422.html",
+   "bytes": 1048576,
+   "sha256": "e5f5b4614d90849f5e0ce102aab30a3138ea08c8a9b9036767c091a5d829b488",
+   "capture": "20210624051231",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20210422.html"
+  },
+  {
+   "file": "MagicCompRules.20210712.html.MagicCompRules.20210922.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "f1175b6c75ce0661bc8c77754a547b42e12e40cb5a876f563b78a9f4bb174b8a",
+   "capture": "20211019030234",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20210712.html.MagicCompRules.20210922.html.diff.html"
+  },
+  {
+   "file": "MagicCompRules.20210922.html",
+   "bytes": 1048576,
+   "sha256": "b7ac747e5f62bcf355ec8946bb085a212c5fdc42d14e1c77587957f161dd719b",
+   "capture": "20211019013803",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20210922.html"
+  },
+  {
+   "file": "MagicCompRules.20211119.html",
+   "bytes": 1048576,
+   "sha256": "7ebf2a4290f2d1fcc41abbecdb2556d843be613c027119615d26b24f576abcdb",
+   "capture": "20211203064113",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20211119.html"
+  },
+  {
+   "file": "MagicCompRules.20220218.html.MagicCompRules.20220429.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "e86376eca33bdca9547fad9709c0ee869e5c84f77c49b68629c6b9692699db0c",
+   "capture": "20220526021344",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20220218.html.MagicCompRules.20220429.html.diff.html"
+  },
+  {
+   "file": "MagicCompRules.20220429.html",
+   "bytes": 1048576,
+   "sha256": "87c0b27172ba0f820df0bfe3d275971579a477c7938089deebff9a215a573c11",
+   "capture": "20220526014706",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20220429.html"
+  },
+  {
+   "file": "MagicCompRules.20220429.html.MagicCompRules.20220610.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "5712898cc27dae46d2c3e080b2cca257790193d5a2ca77629a333e77da6828a3",
+   "capture": "20220628113826",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20220429.html.MagicCompRules.20220610.html.diff.html"
+  },
+  {
+   "file": "MagicCompRules.20220610.html",
+   "bytes": 1048576,
+   "sha256": "3b08c8766fdbe0540412a3e669d4f819729b15f3a83d8c2229d9b8fc9cc46aa1",
+   "capture": "20220628112805",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20220610.html"
+  },
+  {
+   "file": "MagicCompRules.20220708.html.MagicCompRules.20220908.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "fba6a7ea6bbf14ee53ccdc483de57b6e9fb6941bc3d654455c6601ae6d2c3ca3",
+   "capture": "20221007021344",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20220708.html.MagicCompRules.20220908.html.diff.html"
+  },
+  {
+   "file": "MagicCompRules.20220908.html",
+   "bytes": 1048576,
+   "sha256": "054a23f3633210742253aa70fead7f724400031b7d1b673753840bc3d60b49bb",
+   "capture": "20221007022047",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20220908.html"
+  },
+  {
+   "file": "MagicCompRules.20221007.html.MagicCompRules.20221118.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "90e44ab47bab70db93685603d33f8f92bacb53ce38e20e523018776c02d1f6d8",
+   "capture": "20221205175827",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20221007.html.MagicCompRules.20221118.html.diff.html"
+  },
+  {
+   "file": "MagicCompRules.20221118.html",
+   "bytes": 1048576,
+   "sha256": "6e6c39095a32be7d68b80f0d1a326ac86a77178e6f51411a19325c8c5b90e13e",
+   "capture": "20221205175747",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20221118.html"
+  },
+  {
+   "file": "MagicCompRules.20221118.html.MagicCompRules.20230203.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "f1c36a01d34842cdc8df671398dd5a75bc5a36311aab60c03940784df0e63261",
+   "capture": "20230401174003",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20221118.html.MagicCompRules.20230203.html.diff.html"
+  },
+  {
+   "file": "MagicCompRules.20230203.html.MagicCompRules.20230414.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "b542ad845411834a389fc09b9f20a78ff68262cca75f3047a67bb13c945f6c27",
+   "capture": "20230528201704",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20230203.html.MagicCompRules.20230414.html.diff.html"
+  },
+  {
+   "file": "MagicCompRules.20230414.html",
+   "bytes": 1048576,
+   "sha256": "d74264ff54a201a11c629b7c25d9c64737036f0ffd168481457052313957bbc3",
+   "capture": "20230528200636",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20230414.html"
+  },
+  {
+   "file": "MagicCompRules.20230616.html.MagicCompRules.20230901.html.diff.html",
+   "bytes": 1048576,
+   "sha256": "1a7b91571b33f57dfc3e32aac249a66dc6f012a7ce697218868a23caddb9caf3",
+   "capture": "20230924000200",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20230616.html.MagicCompRules.20230901.html.diff.html"
+  },
+  {
+   "file": "MagicCompRules.20230901.html",
+   "bytes": 1048576,
+   "sha256": "35c5f12d3155eb6f03da03f01f9c6877155eb82299dfd801c55db3eedaf237d1",
+   "capture": "20230924013301",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20230901.html"
+  },
+  {
+   "file": "MagicCompRules.20231013.html.MagicCompRules.20231117.html.diff.html",
+   "bytes": 2397950,
+   "sha256": "b8c95f16ae94b3862520c39c0ea22f79ae3d2cb626a9bebb8e44fdeafb02c274",
+   "capture": "20260121000018",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20231013.html.MagicCompRules.20231117.html.diff.html"
+  },
+  {
+   "file": "MagicCompRules.20231117.html",
+   "bytes": 2389686,
+   "sha256": "a85fb7923537dbcee6636eacf6c4a42d4308cf0f06d72673c50939e21b301fd4",
+   "capture": "20251207162657",
+   "original": "https://mjmj.info/data/docs/MagicCompRules.20231117.html"
+  }
+ ],
+ "failures": []
+}

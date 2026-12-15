@@ -1,0 +1,16 @@
+name: guard-no-originals
+
+# Second wall behind .gitignore and the pre-commit hook: even if a
+# local hook is skipped, originals must not land in the public repo.
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check no original texts are tracked
+        run: python3 tools/check_no_originals.py

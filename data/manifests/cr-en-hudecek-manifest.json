@@ -1,0 +1,81 @@
+{
+ "files": [
+  {
+   "file": "rulebook-unlimited-1993-12-01.txt",
+   "bytes": 47442,
+   "sha256": "97c75e3e0222159f24755e0ae8991d6ab302aa5030ca583429abedba5def1f91",
+   "source": "https://hudecekpetr.cz/other/rulebooks/rulebook-unlimited-1993-12-01.txt"
+  },
+  {
+   "file": "rulebook-revised-1994-04.txt",
+   "bytes": 60948,
+   "sha256": "2b2577b06c37d2c6f15dd33a79853037ff50dae041c293b56a61324df79a307f",
+   "source": "https://hudecekpetr.cz/other/rulebooks/rulebook-revised-1994-04.txt"
+  },
+  {
+   "file": "rulings-1994-04-14.zip",
+   "bytes": 43888,
+   "sha256": "63d914e1576e90dd784c9b682c8703f7bf9100dc7a8052637e53a297827052ff",
+   "source": "https://hudecekpetr.cz/other/rulebooks/rulings-1994-04-14.zip"
+  },
+  {
+   "file": "changelog-comprehensive-1996-07-04.txt",
+   "bytes": 10402,
+   "sha256": "bfdc9f77ad39b181f212d4eed8e3f113d0972013aa4d6af6124f2fcb25cdca48",
+   "source": "https://hudecekpetr.cz/other/rulebooks/changelog-comprehensive-1996-07-04.txt"
+  },
+  {
+   "file": "comprehensive-1999-11-01.doc",
+   "bytes": 286208,
+   "sha256": "2b14a769031786f5998c84a8c9b22dc0570981195dd3664e463791e194e3b89e",
+   "source": "https://hudecekpetr.cz/other/rulebooks/comprehensive-1999-11-01.doc"
+  },
+  {
+   "file": "comprehensive-2006-01-04.txt",
+   "bytes": 312471,
+   "sha256": "bc1e75f3c24f5209b094a279026ace050626d107e8a62b532d2b3acdc7771779",
+   "source": "https://hudecekpetr.cz/other/rulebooks/comprehensive-2006-01-04.txt",
+   "effective_date": "2004-06-01",
+   "note": "Filename date is Hudecek posting date; content is the 2004-06-01 edition Academy already holds."
+  },
+  {
+   "file": "comprehensive-2009-09-04.txt",
+   "bytes": 501630,
+   "sha256": "f8cef957e988a215a20bff12b9a185df0b6ca1379b1da3ba74314fbe5f7cbc70",
+   "source": "https://hudecekpetr.cz/other/rulebooks/comprehensive-2009-09-04.txt",
+   "effective_date": "2009-09-04",
+   "note": "Edition Academy lacks. New to the mirror."
+  },
+  {
+   "file": "comprehensive-2012-06-01.txt",
+   "bytes": 595888,
+   "sha256": "c79df458a6aaa404aeffe9266b98302a293e1a0a97c7ac7488dae2ab2e71b177",
+   "source": "https://hudecekpetr.cz/other/rulebooks/comprehensive-2012-06-01.txt",
+   "effective_date": "2012-06-01",
+   "note": "Edition Academy lacks. New to the mirror."
+  },
+  {
+   "file": "comprehensive-2013-04-29.txt",
+   "bytes": 1223529,
+   "sha256": "38d95c76c5b268a30ba7fb5348458067b7b12ad6f2250b0bcfe51ad27b8a2d16",
+   "source": "https://hudecekpetr.cz/other/rulebooks/comprehensive-2013-04-29.txt",
+   "effective_date": "2013-05-01",
+   "note": "UTF-16 encoded; content is the 2013-05-01 edition Academy already holds."
+  },
+  {
+   "file": "comprehensive-2013-07-11.txt",
+   "bytes": 613754,
+   "sha256": "07fd089e77c7afa646a3fcf7c4e18cdecf8bfcb8150f0f489a4bc8e1a86a95f9",
+   "source": "https://hudecekpetr.cz/other/rulebooks/comprehensive-2013-07-11.txt",
+   "effective_date": "2013-07-13",
+   "note": "Content is the 2013-07-13 edition Academy already holds (10-byte file difference)."
+  },
+  {
+   "file": "rulebook-alpha-1993-index.html",
+   "bytes": 123475,
+   "sha256": "3949ba9feb842cb0ea0be3d871961c95e94e5bd5b3aa5a316d5e10930037d976",
+   "source": "https://hudecekpetr.cz/other/rulebooks/rulebook-alpha-1993/index.html"
+  }
+ ],
+ "failures": []
+}
